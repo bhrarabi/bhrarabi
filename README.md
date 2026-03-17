@@ -1,13 +1,11 @@
 <div align="center">
 
-![GitHub Banner](./file_1770722675348.jpg)
-
 # 👋 Hi, I'm Bahar Arabi
 
-### QA Engineer | Test Automation | Python Enthusiast
+### Senior QA Engineer | Test Automation | Python Enthusiast
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-bahar--arabi-blue?style=flat-square&logo=linkedin)](https://linkedin.com/)
-[![Email](https://img.shields.io/badge/Email-bahararabi%40gmail.com-red?style=flat-square&logo=gmail)](mailto:bahararabi@gmail.com)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-bahar--arabi-blue?style=flat-square&logo=linkedin)](https://linkedin.com/in/bahar-arabi/)
+[![Email](https://img.shields.io/badge/Email-bahar.arabi.ba%40gmail.com-red?style=flat-square&logo=gmail)](mailto:bahar.arabi.ba@gmail.com)
 
 </div>
 
@@ -15,7 +13,7 @@
 
 # 🚀 About Me
 
-I'm a **QA Engineer** working in a **crypto exchange trading platform**, focused on improving **software quality, automation, and reliability** of financial systems.
+I'm a **Senior QA Engineer** working in a **crypto exchange trading platform**, focused on improving **software quality, automation, and reliability** of financial systems.
 
 I enjoy building **test automation frameworks**, exploring **backend systems**, and understanding how complex distributed platforms work.
 
@@ -23,7 +21,7 @@ I enjoy building **test automation frameworks**, exploring **backend systems**, 
 Test Automation • API Testing • Trading Systems • Backend Testing
 
 🌱 **Currently Learning:**  
-System Design • Performance Testing with **Locust** • Advanced **Robot Framework** practices
+Advanced Python • Performance Testing with **K6** • Advanced **Robot Framework** practices
 
 ---
 
@@ -36,8 +34,7 @@ I work on testing **high-traffic financial systems** used in cryptocurrency trad
 **Main activities include:**
 
 - 🧪 Designing **automated test frameworks**
-- 🔗 **API testing** for trading and wallet services
-- 🤖 Building **Robot Framework automation**
+- 🔗 **API testing** for trading and matching engine services
 - 📊 Testing **order creation and trading flows**
 - 🔍 Investigating system behavior and bugs in complex backend services
 - ⚡ Improving **test efficiency and coverage**
@@ -52,17 +49,17 @@ Some areas I actively work on:
 - Backend service validation
 - Data verification in financial systems
 - Automation for repetitive QA tasks
-- Performance testing experiments with **Locust**
+- Developing and designing performance testing tool
 
 ---
 
 # 🛠 Technical Skills
 
 ## Languages
+![Java](https://img.shields.io/badge/Java-Advanced-ED8B00?style=flat-square&logo=java)
 ![Python](https://img.shields.io/badge/Python-Advanced-FFD43B?style=flat-square&logo=python&logoColor=blue)
 
 ## Testing & QA
-`Robot Framework`  
 `API Testing`  
 `Test Automation`  
 `Manual Testing`  
@@ -71,7 +68,10 @@ Some areas I actively work on:
 ## Tools
 `Postman`  
 `Git`  
-`Linux`  
+`Locust`
+`JMeter`
+`Selenium`
+`Postgres`
 `Docker (basic)`
 
 ## Backend & Data
@@ -83,24 +83,60 @@ Some areas I actively work on:
 
 # 💡 Professional Experience
 
-## Crypto Exchange | QA Engineer
+### **Senior Software Test Engineer – Nobitex**  
+*Dec 2024 – Present*
 
-Working in the **trading team** of a cryptocurrency exchange platform.
+- Perform **functional testing** of core exchange services, including the **matching engine** and **order processing**
+- Design and execute **performance and stress testing** using **k6** and **JMeter** for high-concurrency workloads
+- Develop **API automation frameworks** with **Python** and **Pytest** and build internal tools to accelerate testing
+- Designed and implemented a **custom load testing tool** using **Python, FastAPI, and RabbitMQ** to simulate distributed workloads
+- Developed a **full-stack test reporting tool** using **Python, FastAPI, JavaScript, HTML, CSS, and DevExtreme** to visualize and analyze automated test results
+- Identify **system bottlenecks** and collaborate with backend engineers to improve **scalability and reliability**
 
-Key responsibilities:
+---
 
-- 🔎 Testing **trading APIs** and **order creation flows**
-- ⚙️ Automating tests using **Python and Robot Framework**
-- 📈 Ensuring stability of **high-volume trading systems**
-- 🔍 Investigating issues across **backend services**
-- 🧪 Writing and maintaining **automated test scenarios**
+### **Senior Software Test Engineer – MyDigipay**  
+*Aug 2023 – Dec 2024*
+
+- Developed **API test frameworks** using **Java, Spring Boot, and Rest Assured**
+- Designed and executed **load and stress tests** for transaction services using **JMeter**
+- Created **test strategies and regression suites** to ensure stable releases
+- Improved software reliability across **distributed payment systems**
+
+---
+
+### **Test Automation Lead & Performance Tester – MTN Irancell**  
+*May 2020 – Aug 2023*
+
+- Designed and executed **distributed load and stress testing frameworks** using **JMeter** for telecom systems handling **thousands of users**
+- Developed **UI automation frameworks** with **Selenium, TestNG, and Allure Report**
+- Enhanced **regression coverage** and **release stability** via **CI/CD integration**
+- Collaborated with backend teams to **identify performance bottlenecks** and optimize throughput
+
+---
+
+### **Test Automation Developer – Pergasteb**  
+*Nov 2019 – Apr 2020*
+
+- Implemented **BDD-based automation frameworks** for **backend/API testing**
+- Designed **CI/CD pipelines** using **GitLab CI/CD** and **Jenkins** for **J2EE projects**
+
+---
+
+### **Database Administrator & Java Developer – Fanpardaz**  
+*Sep 2017 – Sep 2018*
+
+- Managed relational databases (**PostgreSQL**) ensuring **data integrity and performance**
+- Developed backend **Java applications** for maintainable enterprise solutions
+- Implemented **database optimization and query tuning**
 
 ---
 
 # 🎯 Current Goals
 
+- 🎓 Pursuing Master's degree in Software Engineering in Europe
 - 🚀 Become an expert in **test automation architecture**
-- ⚡ Learn **performance testing with Locust**
+- 🛠 Develop and improve **test tools and automation utilities**
 - 🏗 Improve knowledge of **system design and backend systems**
 - 🧠 Expand **Python skills for automation**
 - 🌍 Continue growing as a **QA engineer in large-scale platforms**
@@ -117,8 +153,8 @@ I'm always interested in discussing:
 - Trading platforms
 - Python tools for QA
 
-[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github)](https://github.com/)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin)](https://linkedin.com/)
+[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github)](https://github.com/bhrarabi)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin)](https://linkedin.com/in/bahar-arabi/)
 
 ---
 
